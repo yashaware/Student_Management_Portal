@@ -3,10 +3,10 @@ import streamlit as st
 
 # Configure Page
 st.set_page_config(page_title="Student Management API", layout="centered")
-st.title("🎓 Student Management Portal 555B :heart:")
+st.title("🎓 Student Management Portal")
 
 # Backend API Base URL Configuration
-API_URL = st.sidebar.text_input("Backend API Base URL", value="https://batch-563.onrender.com")
+API_URL = st.sidebar.text_input("Backend API Base URL", value="https://student-management-kmd2.onrender.com")
 
 # Navigation Menu
 option = st.sidebar.selectbox(
